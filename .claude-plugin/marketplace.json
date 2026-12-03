@@ -16,9 +16,9 @@
       "description": "Plan-first coding: the engineer agent writes code by bundled coding rules only after the user approves a plan, the architect agent proposes and reviews solutions, the code-flow skill runs the protocol, the report skill turns a finished change into a feature-level, non-technical task report."
     },
     {
-      "name": "dk-notes",
-      "source": "./plugins/dk-notes",
-      "description": "The obsidian-docs skill: write or reformat documentation and notes as Markdown in an Obsidian vault or a project's docs folder."
+      "name": "dk-docs",
+      "source": "./plugins/dk-docs",
+      "description": "The write-docs skill: write or reformat documentation and notes as Markdown in an Obsidian vault or a project's docs folder."
     }
   ]
 }

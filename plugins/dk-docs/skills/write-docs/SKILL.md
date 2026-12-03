@@ -1,5 +1,5 @@
 ---
-name: obsidian-docs
+name: write-docs
 description: Write or reformat documentation and notes as Markdown files in an Obsidian vault or a project's docs folder — feature docs, architecture decisions, how-tos, reference pages, meeting notes, research notes, and guides of any kind (games, life hacks). Two modes - create a new note from the conversation, or reformat an existing note without changing its meaning. Use whenever the user asks to document something, write it up, make a note or a guide, "write the docs", "document this", "describe it in Obsidian", "make a note", "make a guide", "tidy up this note". Prefer this over Claude Docs or Word unless the user names that format.
 ---
 
