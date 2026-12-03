@@ -7,9 +7,8 @@ A Claude Code plugin marketplace: skills and agents for research, writing code, 
 | Plugin | Contents |
 |---|---|
 | `dk-research` | The `analyze` skill: agrees with you on the width (paths) and depth of a research question, runs `analyst` agents in parallel, and merges their findings into one answer with confidence levels and sources. |
-| `dk-code` | The `engineer` agent writes code by strict rules from `rules/`, and only from a plan you approved. The `architect` agent proposes solution options and looks for flaws in an existing solution. The `code-flow` skill describes how the orchestrator works with them: plan, questions, approval, implementation. |
+| `dk-code` | The `engineer` agent writes code by strict rules from `rules/`, and only from a plan you approved. The `architect` agent proposes solution options and looks for flaws in an existing solution. The `code-flow` skill describes how the orchestrator works with them: plan, questions, approval, implementation. The `report` skill turns a finished code change into a feature-level report for people who don't read code (QA, analysts, managers). |
 | `dk-notes` | The `obsidian-docs` skill: writes or tidies up notes and documentation in Markdown — in an Obsidian vault or in a project's docs folder. |
-| `dk-report` | The `change-report` skill: turns a finished code change into a feature-level report for people who don't read code (QA, analysts, managers). |
 
 ## Installation
 
@@ -20,7 +19,6 @@ In Claude Code:
 /plugin install dk-research@dronn1k-kit
 /plugin install dk-code@dronn1k-kit
 /plugin install dk-notes@dronn1k-kit
-/plugin install dk-report@dronn1k-kit
 ```
 
 Install any combination — the plugins don't depend on each other. If the repository is private, Claude Code fetches it through git, so you need access to it: an SSH key or an authenticated `gh`. Updates arrive with every commit, since the plugins have no version number.
@@ -29,12 +27,12 @@ Install any combination — the plugins don't depend on each other. If the repos
 
 Plugin components are named with the plugin prefix:
 
-- skills — `/dk-research:analyze`, `/dk-code:code-flow`, `/dk-notes:obsidian-docs`, `/dk-report:change-report`; Claude also launches them on its own, by their descriptions;
+- skills — `/dk-research:analyze`, `/dk-code:code-flow`, `/dk-code:report`, `/dk-notes:obsidian-docs`; Claude also launches them on its own, by their descriptions;
 - agents — `dk-research:analyst`, `dk-code:engineer`, `dk-code:architect`.
 
 To apply the `engineer` protocol to every coding task, add a line like "For any task that writes or changes code, first load the `dk-code:code-flow` skill and work by it" to your `~/.claude/CLAUDE.md`. A plugin can't ship a `CLAUDE.md` of its own.
 
-**Language.** The first time you run any skill in the kit, Claude asks which language to talk to you in and stores the answer in `~/.config/dronn1k-kit/language` — one file for all plugins. To choose again, say "change language" in any language. The language applies to the conversation and to the agents' answers. `change-report` writes its report in English by default, and `obsidian-docs` writes notes in the language of the vault or project.
+**Language.** The first time you run any skill in the kit, Claude asks which language to talk to you in and stores the answer in `~/.config/dronn1k-kit/language` — one file for all plugins. To choose again, say "change language" in any language. The language applies to the conversation and to the agents' answers. `report` writes its report in English by default, and `obsidian-docs` writes notes in the language of the vault or project.
 
 ## Good to know
 

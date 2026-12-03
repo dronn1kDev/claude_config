@@ -1,5 +1,5 @@
 ---
-name: change-report
+name: report
 description: Turn a completed code change into a non-technical, feature-level task report in English — describing WHICH user-facing features and screens were touched, not which files or functions. Use this whenever the user asks for a report, summary, changelog, MR/PR description, Jira comment, or "explain what changed for someone who doesn't read code" about work that was just finished. Also use it when the user asks for the change list "as features", "for a manager/QA/analyst", "in plain language", or says the previous answer was too technical — even if they never say the word "report".
 ---
 
