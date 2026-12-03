@@ -1,7 +1,6 @@
 ---
 name: analyst
 description: Researches ONE path (angle) of an analysis question and returns findings with confidence levels and sources. Launched by the `dk-research:analyze` skill — one instance per path, in parallel. Do not launch directly for a whole question; go through the `dk-research:analyze` skill so width and depth get settled first.
-model: opus
 disallowedTools: Write, Edit, NotebookEdit
 ---
 

@@ -67,13 +67,14 @@ One line to the user before launching, so they know what to expect:
 
 Then launch **all paths in one message**, one Agent call per path,
 `subagent_type: "dk-research:analyst"`,
-running in the background. Pick the model by depth:
+running in the background. Don't pass `model`: the analysts run on the model the user has
+selected. Depth sets the budget and the wait:
 
-| Depth | `model` | Budget per path | Expected wait |
-|---|---|---|---|
-| quick | `sonnet` | 2–3 sources, no cross-check | ~1–3 min |
-| standard | `opus` | 5–10 sources, key claims confirmed twice | ~5–10 min |
-| deep | `opus` | 10–20+, primary sources, everything cross-checked, plus a critic pass (step 4) | ~15–30+ min |
+| Depth | Budget per path | Expected wait |
+|---|---|---|
+| quick | 2–3 sources, no cross-check | ~1–3 min |
+| standard | 5–10 sources, key claims confirmed twice | ~5–10 min |
+| deep | 10–20+, primary sources, everything cross-checked, plus a critic pass (step 4) | ~15–30+ min |
 
 Each analyst's prompt must stand alone — it does not see this conversation:
 

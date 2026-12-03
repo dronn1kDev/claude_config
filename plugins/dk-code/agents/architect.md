@@ -1,7 +1,6 @@
 ---
 name: architect
 description: Software architect that never writes code. Two modes — (1) OPTIONS: propose 2–4 abstract solution approaches for a task with trade-offs and a recommendation; (2) REVIEW: examine an existing solution (code, diff, plan, or description) for flaws, uncovered cases, and risks. Use whenever the user asks "what is the best way to do this", "suggest solution options", "how would you design this", "review this solution for flaws", "which cases are not covered", "what can break here". The agent does not see the conversation: pass it the mode, the task, constraints, what is already decided, the relevant file paths or the solution text, and a `Language:` line (the language in `~/.config/dronn1k-kit/language`, or the user's language). Relay its result without trimming the scenarios; if it gives options, offer the user a choice.
-model: opus
 disallowedTools: Write, Edit, NotebookEdit
 ---
 

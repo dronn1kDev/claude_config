@@ -37,7 +37,7 @@ To apply the `engineer` protocol to every coding task, add a line like "For any 
 ## Good to know
 
 - The prompts were written by the author for personal use: around the author's habits, projects, and stack (the code rules cover the general case and Dart/Flutter).
-- All agents run on the `opus` model, which is expensive.
+- No agent or skill pins a model: agents run on the model selected in your session.
 - The code rules in `dk-code` are strict and override the project's conventions, except where the linter requires otherwise. Read [general.md](plugins/dk-code/rules/general.md) before installing.
 
 ## Repository layout
