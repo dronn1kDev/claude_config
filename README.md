@@ -2,6 +2,8 @@
 
 A Claude Code plugin marketplace: skills and agents for research, writing code, notes, and change reports. The plugins install through `/plugin`, live apart from your own configuration, and leave your `agents/`, `skills/`, and `CLAUDE.md` untouched.
 
+> **Built for personal use.** The author wrote these plugins for their own work, around their own habits, projects, and stack. They are shared as is. To change anything, make your own copy — see [Customizing](#customizing).
+
 ## What's inside
 
 | Plugin | Contents |
@@ -36,9 +38,36 @@ To apply the `engineer` protocol to every coding task, add a line like "For any 
 
 ## Good to know
 
-- The prompts were written by the author for personal use: around the author's habits, projects, and stack (the code rules cover the general case and Dart/Flutter).
+- The code rules cover the general case and Dart/Flutter only.
 - No agent or skill pins a model: agents run on the model selected in your session.
 - The code rules in `dk-code` are strict and override the project's conventions, except where the linter requires otherwise. Read [general.md](plugins/dk-code/rules/general.md) before installing.
+
+## Customizing
+
+To adapt the plugins to your own workflow, clone the repository and connect the clone as a local marketplace — a folder on disk instead of GitHub:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/dronn1kDev/claude_config.git ~/dronn1k-kit
+   ```
+
+2. If you already added the marketplace from GitHub, remove it in Claude Code — the local one has the same name, `dronn1k-kit`:
+
+   ```
+   /plugin marketplace remove dronn1k-kit
+   ```
+
+3. Add the folder as a marketplace and install the plugins you need:
+
+   ```
+   /plugin marketplace add ~/dronn1k-kit
+   /plugin install dk-code@dronn1k-kit
+   ```
+
+4. Edit the files in `plugins/` and run `/reload-plugins` — changes take effect without reinstalling.
+
+Keep the [LICENSE](LICENSE) file in your copy (see [License](#license)).
 
 ## Repository layout
 
@@ -49,7 +78,7 @@ Links inside a plugin point only to files of the same plugin: through `${CLAUDE_
 
 ## Development
 
-Add your clone as a local marketplace with `/plugin marketplace add <path to clone>`, then install the plugins as in "Installation". The plugins are read straight from the clone, so edits in `plugins/` take effect after `/reload-plugins`, without reinstalling. Before committing, validate the marketplace and the plugins:
+Connect your clone as a local marketplace, as in [Customizing](#customizing). Before committing, validate the marketplace and the plugins:
 
 ```bash
 claude plugin validate .
