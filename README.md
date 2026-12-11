@@ -57,3 +57,10 @@ for p in plugins/dk-*; do claude plugin validate "$p"; done
 ```
 
 Warnings about `version` are expected: the version is left out on purpose.
+
+## License
+
+[MIT](LICENSE) © dronn1k.
+
+- **No warranty.** The plugins are provided "as is". You use them in your projects at your own risk: the author is not liable for the results, including code, documents, or decisions produced with their help.
+- **Attribution.** Any copy, fork, or modified version, whole or in part, must keep the copyright line and the text of the [LICENSE](LICENSE) file, so the original author stays named.

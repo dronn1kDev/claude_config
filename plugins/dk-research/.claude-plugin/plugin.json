@@ -3,5 +3,6 @@
   "description": "Structured research: the analyze skill settles width and depth and runs analyst subagents in parallel, then merges their findings with confidence levels and sources.",
   "author": {
     "name": "dronn1k"
-  }
+  },
+  "license": "MIT"
 }
