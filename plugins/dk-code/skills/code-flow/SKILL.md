@@ -99,6 +99,11 @@ When the user asks for solution options ("what is the best way to do this", "sug
 review of a solution for flaws and uncovered cases, delegate to the `dk-code:architect` agent
 instead of answering directly. It doesn't see the conversation, so pass the mode
 (options/review), the task, constraints, what's already decided, the relevant file paths or
-the solution text, and `Language: <language>`. Relay its result without trimming the
-scenarios; if it gives options, offer the user a choice, and pass the chosen one to the
-engineer in step 1.
+the solution text, and `Language: <language>`.
+
+The user never sees an agent's report — only what you write. So relay the architect's result
+as your own message text first, without trimming the scenarios: each option with its essence,
+pros, cons and risks, the comparison, the recommendation, and the open questions. Only after
+that message, if it gives options, offer the user a choice (AskUserQuestion), and pass the
+chosen one to the engineer in step 1. Never replace the relay with the short option
+descriptions of the question dialog — they are labels, not the analysis.
